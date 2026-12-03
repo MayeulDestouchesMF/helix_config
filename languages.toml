@@ -2,16 +2,24 @@
 
 [[language]]
 name = "python"
-# Requires basedpyright and ruff (can be installed with pipx or uv tool)
-language-servers = ["basedpyright", "ruff"]
+# Most language severs can be installed with pipx or uv tool
+language-servers = ["ty", "ruff"]
 auto-format = true # ":toggle-option autoformat" to disable
 formatter = { command = "sh", args = ["-c", """
   ruff check --select I --fix - | ruff format -
   """] }
 
+[language-server.ty]
+command = "ty"
+args = ["server"]
+
 [language-server.ruff]
 command = "ruff"
 args = ["server"]
+
+[language-server.pyrefly]
+command = "pyrefly"
+args = ["lsp"]
 
 [[language]]
 name = "toml"
