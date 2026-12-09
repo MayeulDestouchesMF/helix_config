@@ -30,6 +30,11 @@ file-types = [
   "interface.F90",
 ]
 
+[[grammar]]
+# Modification from official hx repo to avoid grammar fetch errors (2026)
+name = "gotmpl"
+source = { git = "https://github.com/ngalaiko/tree-sitter-go-template", rev = "aa71f63de226c5592dfbfc1f29949522d7c95fac" }
+
 [[language]]
 name = "json"
 formatter = { command = 'python3', args = ["-m", "json.tool"] }
