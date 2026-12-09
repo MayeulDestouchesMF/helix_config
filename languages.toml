@@ -71,3 +71,15 @@ name = "toml"
 # Requires taplo (can be installed with pipx)
 formatter = { command = "taplo", args = ["format", "-"] }
 auto-format = true
+
+[[language]]
+name = "vimscript"
+scope = "source.vim"
+file-types = ["vim", { glob = "vimrc" }, { glob = ".vimrc" }]
+comment-tokens = "\""
+indent = { tab-width = 4, unit = "    " }
+grammar = "vim"
+
+[[grammar]]
+name = "vim"
+source = { git = "https://github.com/tree-sitter-grammars/tree-sitter-vim", rev = "039c8d0aa1deae00ddeb0374dd70bcc0ec56938d" }
