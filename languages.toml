@@ -38,6 +38,8 @@ source = { git = "https://github.com/ngalaiko/tree-sitter-go-template", rev = "a
 [[language]]
 name = "json"
 formatter = { command = 'python3', args = ["-m", "json.tool"] }
+auto-format = false
+
 
 [[language]]
 # Install texlab from prebuild binary for LSP supportlsoA
